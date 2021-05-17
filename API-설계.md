@@ -10,7 +10,7 @@
 }
 ```
 
-2. 가까운 여행지("main/trip-location")
+2. 가까운 여행지("/main/trip-location")
 ```json
 {
 
@@ -22,7 +22,7 @@
 }
 ```
 
-3. 하단 배너("main/by-theme")
+3. 하단 배너("/main/by-theme")
 ```json
 {
 
