@@ -45,11 +45,11 @@ Response
 Request
 ```json
 {
-"location" : "String"
-"check_in" : "date - String"
-"check_out" : "date - String"
-"price_min" : "int"
-"price_max" : "int"
+"location" : "String" , 
+"check_in" : "date - String" ,
+"check_out" : "date - String" ,
+"price_min" : "int" ,
+"price_max" : "int" ,
 "head_count" : "int"
 }
 ```
