@@ -33,7 +33,7 @@ Response
 {
 "themes":
    [{
-    "title" : "String"
+    "title" : "String" ,
     "image_url" : "String"
    }]
 }
