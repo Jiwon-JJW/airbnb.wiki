@@ -3,9 +3,9 @@ Response
 ```json
 {
 
-"image" : "String", 
-"title1" : "String", 
-"title2" : "String",
+"image" : "String" , 
+"title1" : "String" , 
+"title2" : "String" ,
 "title3" : "String"
 
 }
@@ -16,9 +16,9 @@ Response
 ```json
 {
 
-"location" : "String", 
-"image" : "String", 
-"image_name" : "String", 
+"location" : "String" , 
+"image" : "String" , 
+"image_name" : "String" , 
 "distance" : "String"
 
 }
