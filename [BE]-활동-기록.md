@@ -1,1 +1,13 @@
-.
+## 05172021
+
+- API 1차 설계
+  - 메인 페이지, 검색, 프로퍼티 리스팅
+
+## 05182021
+
+- API 1차 설계 마무리
+  - 검색 시 쿼리 스트링으로 필터, 예약, 위시리스트 등
+- ERD v.1
+
+  ![](https://user-images.githubusercontent.com/69128652/118602771-0f328280-b7ee-11eb-924f-9db3e5d2fa04.png)
+- [OAuth 참고 자료](https://www.youtube.com/watch?v=YtFYSva6MbI&list=PL93mKxaRDidECgjOBjPgI3Dyo8ka6Ilqm&index=65) 62-65강
