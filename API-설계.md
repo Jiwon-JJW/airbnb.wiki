@@ -153,11 +153,11 @@ REQUEST BODY
 	"name" : "String",
 	"location" : "String",
 	"images" : "String",
-	"checkin" : "String",
-	"checkout" : "String",
+	"check_in_date" : "String",
+	"check_out_date" : "String",
 	"hostName" : "String",
 	"totalPrice" : "int",
-	"numberOfGuests" : "int"
+	"guest_count" : "int"
 }
 ```
 
