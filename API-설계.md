@@ -97,17 +97,17 @@ Response
 			"name": "String",
 			"image": "String"
 		},
-		"structure": {
-			"type": "String",
-			"bed": "int",
-			"bath": "int"
-		},
-		"maxOccupancy": 5,
+		"type": "String",
+		"bed_count": "int",
+		"bath_cont": "int",
+		"max_occupancy": 5,
 		"rating": "double",
 		"reviewCount": "int",
 		"pricePerNight": "int",
 		"cleaningFee": "int",
-		"occupiedDate": [20210624, 20210625, 20210626]
+		"latitude": "int",
+		"longtitude": "int",
+		"occupied_date": [20210624, 20210625, 20210626]
 	}
 }
 ```
