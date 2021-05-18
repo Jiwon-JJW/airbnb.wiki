@@ -20,7 +20,7 @@ Response
 		}
 	],
 	"CollectionAnywhereImage": [{
-			"imageURL": "String",
+			"image_url": "String",
 			"name": "String",
 		},
 		{
