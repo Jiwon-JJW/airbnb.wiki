@@ -27,12 +27,12 @@ Response
 	],
 	"CollectionAnywhereImage": [{
 			"regionImageURL": "String",
-			"region": "String",
+			"name": "String",
 			"distance": "String"
 		},
 		{
 			"regionImageURL": "String",
-			"region": "String",
+			"name": "String",
 			"distance": "String"
 		}
 	]
