@@ -6,7 +6,7 @@ Response
 	"location": [{
 			"imageURL": "String",
 			"name": "String",
-			"distance": "String
+			"distance": "String"
 		},
 		{
 			"imageURL": "String",
