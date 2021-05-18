@@ -3,16 +3,10 @@
 Response
 ```json
 {
-	"mainImage": {
-		"mainImageViewURL": "String",
-		"mainImageVIewTitle": "String",
-		"mainImageViewSubTitle": "String",
-		"buttonTitle": "String"
-	},
 	"location": [{
 			"imageURL": "String",
 			"name": "String",
-			"distance": "String"    -> distance를 정할 기준 위치가 모호하다
+			"distance": "String
 		},
 		{
 			"imageURL": "String",
