@@ -155,7 +155,7 @@ REQUEST BODY
 	"images" : "String",
 	"check_in_date" : "String",
 	"check_out_date" : "String",
-	"hostName" : "String",
+	"host_name" : "String",
 	"totalPrice" : "int",
 	"guest_count" : "int"
 }
