@@ -4,30 +4,28 @@ Response
 ```json
 {
 	"location": [{
-			"imageURL": "String",
+			"image_url": "String",
 			"name": "String",
 			"distance": "String"
 		},
 		{
-			"imageURL": "String",
+			"image_url": "String",
 			"name": "String",
 			"distance": "String"
 		},
 		{
-			"imageURL": "String",
+			"image_url": "String",
 			"name": "String",
 			"distance": "String"
 		}
 	],
 	"CollectionAnywhereImage": [{
-			"regionImageURL": "String",
+			"imageURL": "String",
 			"name": "String",
-			"distance": "String"
 		},
 		{
-			"regionImageURL": "String",
+			"image_url": "String",
 			"name": "String",
-			"distance": "String"
 		}
 	]
 }
