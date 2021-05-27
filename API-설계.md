@@ -1,4 +1,4 @@
-1. 메인 (GET: `/index`)
+1. 메인 (GET: `/main`)
 
 Response
 ```json
@@ -19,19 +19,29 @@ Response
 			"distance": "String"
 		}
 	],
-	"CollectionAnywhereImage": [{
-			"image_url": "String",
+	"property_category": [{
 			"name": "String",
+			"image_url": "String"
 		},
 		{
-			"image_url": "String",
 			"name": "String",
+			"image_url": "String"
 		}
 	]
 }
 ```
 
-2. 숙소 List(GET: `/search`)
+2. 그래프 값(GET: `/search/{locationId}`)
+
+Response
+```json
+{
+	"averagePrice": "int",
+	"numberOfRooms": [0, 1, 0, 2, 4, 6, 8, 4, 2, 1]
+}
+```
+
+3. 숙소 List(GET: `/search`)
 
 Request
 - 필요한 값: location, check in&out date, price range, headcount
@@ -41,8 +51,6 @@ Request
 Response
 ```json
 {
-	"averagePrice": "int",
-	"numberOfRooms": [0, 1, 0, 2, 4, 6, 8, 4, 2, 1],
 	"rooms": [{
                  "roomId" : "Long",
 		"image_url": "String",
@@ -76,46 +84,56 @@ Response
 }
 ```
 
-3. 숙소 상세 페이지 (GET `/rooms/{roomId}`)
+4. 숙소 상세 페이지 (GET `/rooms/{roomId}`)
 
 ```json
 {
 	"roomImage": ["url1", "url2", "url3"],
-	"room": {
+	"title": "String",
+	"description": "String",
+	"location": "String",
+	"host": {
 		"name": "String",
-		"description": "String",
-		"location": "String",
-		"host": {
-			"name": "String",
-			"image": "String"
-		},
-		"type": "String",
-		"bed_count": "int",
-		"bath_cont": "int",
-		"max_occupancy": 5,
-		"rating": "double",
-		"reviewCount": "int",
-		"pricePerNight": "int",
-		"cleaningFee": "int",
-		"latitude": "int",
-		"longtitude": "int",
-		"occupied_date": [20210624, 20210625, 20210626]
-	}
+		"image": "String"
+	},
+	"type": "String",
+	"bed_count": "int",
+	"bath_cont": "int",
+	"max_occupancy": 5,
+	"rating": "double",
+	"reviewCount": "int",
+	"pricePerNight": "int",
+	"cleaningFee": "int",
+	"latitude": "double",
+	"longtitude": "double",
+	"occupied_date": [20210624, 20210625, 20210626]
 }
 ```
 
-4. 예약하기 (POST `/rooms/reservation/{roomId}/{userId}`)
+5-1. 예약하기 (GET `/reservation/{roomId}`)
 
 REQUEST BODY
 ```json
 {
 	"checkin" : "String",
 	"checkout" : "String",
+        "guestCount" : "int",
+}
+```
+
+5-2. 예약하기 (POST `/reservation/{roomId}`)
+
+REQUEST BODY
+```json
+{
+	"checkin" : "String",
+	"checkout" : "String",
+        "guestCount" : "int",
 	"totalPrice" : "int"
 }
 ```
 
-5. 에약 조회 (GET `/reservations`)
+6. 에약 조회 (GET `/reservations`)
 
 ```json
 {
@@ -138,7 +156,7 @@ REQUEST BODY
 }
 ```
 
-6. 예약 상세 조회 (GET `/reservations/{reservationId}`)
+7. 예약 상세 조회 (GET `/reservations/{reservationId}`)
 
 ```json
 {
@@ -154,16 +172,16 @@ REQUEST BODY
 ```
 
 
-7. 예약 취소 (DELETE `/reservations/{reservationId}`)
+8. 예약 취소 (DELETE `/reservations/{reservationId}`)
 
 성공 시 200대 코드 반환
 
-8. 위시리스트 조회 (GET `/wishlist`)
+9. 위시리스트 조회 (GET `/wishlist`)
 
 ```json
 {
 	"rooms": [{
-                 "roomId" : "Long",
+                "roomId" : "Long",
 		"image_url": "String",
 		"title": "String",
 		"bookmark": "boolean",
@@ -173,7 +191,7 @@ REQUEST BODY
 		"rating": "double"
 	},
         {
-                 "roomId" : "Long",
+                "roomId" : "Long",
 		"image_url": "String",
 		"title": "String",
 		"bookmark": "boolean",
@@ -183,7 +201,7 @@ REQUEST BODY
 		"rating": "double"
 	},
         {
-                 "roomId" : "Long",
+                "roomId" : "Long",
 		"image_url": "String",
 		"title": "String",
 		"bookmark": "boolean",
