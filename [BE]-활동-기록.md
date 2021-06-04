@@ -20,6 +20,8 @@
 
 - 쉘스크립트를 이용하여 슬랙 연동 및 배포 반자동화를 했다.
 
+![](https://user-images.githubusercontent.com/69128652/120766193-f26bae00-c554-11eb-941d-b994ca0acd40.png)
+
 - Oauth Login 기능을 구현 했다.
 
 ## 프로젝트를 마무리 하며...
