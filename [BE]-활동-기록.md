@@ -13,6 +13,9 @@
 - [OAuth 참고 자료](https://www.youtube.com/watch?v=YtFYSva6MbI&list=PL93mKxaRDidECgjOBjPgI3Dyo8ka6Ilqm&index=65) 62-65강
 
 ## 06042021
+- API
+![image](https://user-images.githubusercontent.com/59776016/120771430-28f7f780-c55a-11eb-903c-f97994c4a418.png)
+
 - jasypt 라는 기능을 이용하여 DB 정보를 암호화 했다.
 ![image](https://user-images.githubusercontent.com/69128652/120758518-e845b180-c54c-11eb-8e9e-0662cbcd9158.png)
 ![image](https://user-images.githubusercontent.com/69128652/120758671-13c89c00-c54d-11eb-97f1-b915935e7bc5.png)
